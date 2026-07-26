@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Find a Therapist</title>
+  <desc id="d3">Icon of two people sitting and talking, representing therapy sessions</desc>
+  <rect width="300" height="200" fill="#f1ecf9"/>
+  <circle cx="110" cy="80" r="26" fill="#7d63a8"/>
+  <path d="M70 165c0-30 20-48 40-48s40 18 40 48z" fill="#7d63a8"/>
+  <circle cx="200" cy="90" r="22" fill="#b79fd6"/>
+  <path d="M168 165c0-26 16-42 32-42s32 16 32 42z" fill="#b79fd6"/>
+  <rect x="130" y="120" width="45" height="8" rx="4" fill="#fff" opacity="0.7"/>
+</svg>

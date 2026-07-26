@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-labelledby="t6 d6">
+  <title id="t6">Indigenous &amp; Treaty Services</title>
+  <desc id="d6">Icon of a feather, representing mental health and wellness services for treaty status and Indigenous residents</desc>
+  <rect width="300" height="200" fill="#fbf3e6"/>
+  <g transform="rotate(25 150 100)">
+    <path d="M150 40c22 0 30 40 30 70s-14 60-30 60-30-30-30-60 8-70 30-70z" fill="#d99b4b"/>
+    <line x1="150" y1="42" x2="150" y2="168" stroke="#a9702a" stroke-width="3"/>
+    <line x1="150" y1="70" x2="128" y2="60" stroke="#a9702a" stroke-width="3"/>
+    <line x1="150" y1="70" x2="172" y2="60" stroke="#a9702a" stroke-width="3"/>
+    <line x1="150" y1="95" x2="124" y2="88" stroke="#a9702a" stroke-width="3"/>
+    <line x1="150" y1="95" x2="176" y2="88" stroke="#a9702a" stroke-width="3"/>
+    <line x1="150" y1="120" x2="126" y2="118" stroke="#a9702a" stroke-width="3"/>
+    <line x1="150" y1="120" x2="174" y2="118" stroke="#a9702a" stroke-width="3"/>
+  </g>
+</svg>

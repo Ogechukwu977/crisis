@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-labelledby="t9 d9">
+  <title id="t9">Online Booking</title>
+  <desc id="d9">Icon of a laptop with a calendar checkmark, representing online counselling booking portals</desc>
+  <rect width="300" height="200" fill="#eef2fb"/>
+  <rect x="70" y="60" width="160" height="95" rx="8" fill="#4a5fa4"/>
+  <rect x="82" y="72" width="136" height="71" fill="#eef2fb"/>
+  <polygon points="55,160 245,160 225,178 75,178" fill="#33447a"/>
+  <rect x="112" y="88" width="76" height="42" rx="4" fill="#4a5fa4"/>
+  <polyline points="126,110 138,122 162,96" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

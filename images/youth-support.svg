@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-labelledby="t8 d8">
+  <title id="t8">Youth Support</title>
+  <desc id="d8">Icon of a text message bubble with a star, representing youth text and chat support lines</desc>
+  <rect width="300" height="200" fill="#fdf2f8"/>
+  <rect x="65" y="55" width="170" height="95" rx="20" fill="#d9689b"/>
+  <polygon points="110,150 110,172 140,150" fill="#d9689b"/>
+  <polygon points="150,80 158,98 178,100 163,113 167,133 150,123 133,133 137,113 122,100 142,98" fill="#fff"/>
+</svg>

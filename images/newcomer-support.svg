@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-labelledby="t7 d7">
+  <title id="t7">Newcomer Support</title>
+  <desc id="d7">Icon of a globe held by two hands, representing settlement and newcomer mental health support</desc>
+  <rect width="300" height="200" fill="#eef6ee"/>
+  <circle cx="150" cy="95" r="55" fill="#5f9e6f"/>
+  <ellipse cx="150" cy="95" rx="55" ry="22" fill="none" stroke="#eef6ee" stroke-width="4"/>
+  <line x1="95" y1="95" x2="205" y2="95" stroke="#eef6ee" stroke-width="4"/>
+  <line x1="150" y1="40" x2="150" y2="150" stroke="#eef6ee" stroke-width="4"/>
+  <path d="M85 165c10-25 30-25 40-10 10-15 30-15 40 10z" fill="#3f7a4d"/>
+</svg>

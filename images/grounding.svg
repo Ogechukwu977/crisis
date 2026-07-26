@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-labelledby="t4 d4">
+  <title id="t4">Grounding Techniques</title>
+  <desc id="d4">Icon of a lotus flower over calm water ripples, representing grounding and breathing exercises</desc>
+  <rect width="300" height="200" fill="#eaf7f2"/>
+  <circle cx="150" cy="150" r="90" fill="none" stroke="#bfe3d2" stroke-width="4"/>
+  <circle cx="150" cy="150" r="60" fill="none" stroke="#bfe3d2" stroke-width="4"/>
+  <g transform="translate(150,95)">
+    <path d="M0 0c-30 10-30 45 0 55 30-10 30-45 0-55z" fill="#4d9a7a"/>
+    <path d="M0 0c-16 14-16 40 0 55 16-15 16-41 0-55z" fill="#6ab596"/>
+    <path d="M-42 20c-4 20 12 38 30 33-6-18-14-30-30-33z" fill="#4d9a7a"/>
+    <path d="M42 20c4 20-12 38-30 33 6-18 14-30 30-33z" fill="#4d9a7a"/>
+  </g>
+</svg>

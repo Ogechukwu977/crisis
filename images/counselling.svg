@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Free Counselling</title>
+  <desc id="d2">Icon of two chat bubbles with a heart, representing free counselling conversations</desc>
+  <rect width="300" height="200" fill="#eaf3fb"/>
+  <rect x="55" y="55" width="130" height="85" rx="18" fill="#3f7ea6"/>
+  <polygon points="90,140 90,160 115,140" fill="#3f7ea6"/>
+  <rect x="120" y="80" width="125" height="80" rx="18" fill="#8fc1a9"/>
+  <polygon points="220,160 220,178 198,160" fill="#8fc1a9"/>
+  <path d="M175 105c-6-8-20-8-24 2-4-9-18-9-23-1-6 9 3 20 23 34 21-14 30-25 24-35z" fill="#fff"/>
+</svg>
